@@ -1,0 +1,3 @@
+The Wiki is about Vertex AI、Gemini、Tool Calling、LangChain、Smolagents...
+
+これらツール／フレームワーク／用語の説明と使い方などの整理。
