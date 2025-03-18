@@ -10,4 +10,4 @@ Tool Calling はあくまで LLM の外側で実行するもので、LLM 自分�
 
 ※[Tool/function calling | Langchain](https://python.langchain.com/v0.1/docs/modules/model_io/chat/function_calling/)
 
-サンプルソースコードは[こちら]()
+サンプルソースコードは[こちら](https://zenn.dev/google_cloud_jp/articles/3fa4da1eb63948#agent-%E6%9C%AC%E4%BD%93%E3%81%AE%E5%AE%9F%E8%A3%85)
